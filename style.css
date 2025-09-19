@@ -1,0 +1,24 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        input {
+            padding: 8px;
+            font-size: 16px;
+            width: 60px;
+            margin-right: 10px;
+        }
+        button {
+            padding: 8px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #multiplicacion {
+            margin-top: 20px;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+        #multiplicacion span.error {
+            color: red;
+            font-weight: bold;
+        }
